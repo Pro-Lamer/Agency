@@ -1,0 +1,6 @@
+
+> research-analytics-backend@1.0.0 dev
+> tsx watch src/server.ts
+
+16:09:07 [tsx] change in ./src\lib\env.ts Rerunning...
+c[INFO] API started on port 8080
